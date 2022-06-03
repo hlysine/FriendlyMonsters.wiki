@@ -1,7 +1,7 @@
-- **[Getting Started](Getting-Started)**
+#### [Getting Started](Getting-Started)
 
-- **[Configurations](Configurations)**
+#### [Configurations](Configurations)
 
-- **[Animations](Animations)**
+#### [Animations](Animations)
 
-- **[Triggers](Triggers)**
+#### [Triggers](Triggers)
