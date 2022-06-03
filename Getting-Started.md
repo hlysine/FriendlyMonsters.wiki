@@ -75,6 +75,8 @@ public void use(AbstractPlayer player, AbstractMonster monster) {
 
 A better way is to use the equivalent methods in `MinionUtils`, which works for all characters, custom or not:
 
+> The API of `MinionUtils` is similar to that of `BasePlayerMinionHelper` in Kobting/STSFriendlyMinions, but `MinionUtils` works for all types of players.
+
 ```java
 public void use(AbstractPlayer player, AbstractMonster monster) {
     MinionUtils.addMinion(player, new ExampleMinion(200, 400));
