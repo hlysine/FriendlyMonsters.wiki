@@ -58,7 +58,7 @@ public ExampleMinion(float drawX, float drawY) {
 > ```java
 > setBaseMinionCount(YOUR_NEW_MAX_MINION_COUNT);
 > ```
-> Other configurations can also be set in the same manner. See Configurations.
+> Other configurations can also be set in the same manner. See [Configurations](../Configurations).
 
 # 3. Summon a minion
 
