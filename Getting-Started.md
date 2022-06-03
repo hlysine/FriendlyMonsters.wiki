@@ -19,7 +19,7 @@ public static class ExampleMinion extends AbstractFriendlyMonster {
 }
 ```
 
-You can pass in null for the image texture if you are using animations. See Animations for details.
+You can pass in null for the image texture if you are using animations. See [Animations](../Animations) for details.
 
 You can control the minion in whatever way you want, but if you want the player to be able to choose the minion's move each round, you can add those options with the `addMove` method. A basic button with a tooltip is displayed for each option. You can add those options in the constructor of the minion, and then modify them later via the public methods on the minion. Example:
 
